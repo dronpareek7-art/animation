@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main{
+position: relative;
+
+}
+.box{
+    position: absolute;
+    height: 150px;
+    width: 150px;
+    background-image: url(download.jpeg);
+    object-fit: cover;
+    border: 2px solid lightblue;
+    border-radius: 50%;
+    background-color: blueviolet;
+    animation: circle 3s alternate infinite linear;
+}
+
+@keyframes circle {
+  0%   { 
+    left: 0; 
+      top: 0; 
+      border-radius: 50%;
+    }
+  25%  { 
+    left: 100px;
+     top: 150px; 
+     transform: rotate(180deg);
+    }  
+  50%  {
+     left: 200px;
+      top: 0;
+      border-radius: 0;
+       transform: rotate(360deg);
+     }
+  75%  {
+     left: 300px;
+      top: 150px;
+      border-radius: 50%;
+     }  
+  100% {
+     left: 400px;
+      top: 0;
+      border-radius: 0;
+     }      
+}
